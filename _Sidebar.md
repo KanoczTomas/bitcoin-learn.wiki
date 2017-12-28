@@ -1,1 +1,0 @@
-* How is hash rate calculated
